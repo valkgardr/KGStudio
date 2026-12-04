@@ -11,7 +11,7 @@
   </picture>
 </h1>
 
-## 一款基於瀏覽器的 DAW，內建 AI 助手與 AI 樂器
+<h2 align="center">一款基於瀏覽器的 DAW，內建 AI 助手與 AI 樂器</h2>
 
 <div align="center">
   <h3><a href="https://kgaudiolab.github.io/kgstudio"><b>◀ 立即在瀏覽器中線上使用 KGStudio ▶</b></a></h3>

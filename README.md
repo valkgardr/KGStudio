@@ -11,7 +11,7 @@ English | [Français](./README-fr.md) | [简体中文](./README-zh_cn.md) | [繁
   </picture>
 </h1>
 
-## A Browser-Based DAW with an AI Assistant and AI Instruments
+<h2 align="center">A Browser-Based DAW with an AI Assistant and AI Instruments</h2>
 
 <div align="center">
   <h3><a href="https://kgaudiolab.github.io/kgstudio"><b>◀ Start using KGStudio online inside of your browser ▶</b></a></h3>

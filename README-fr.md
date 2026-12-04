@@ -11,7 +11,7 @@
   </picture>
 </h1>
 
-## Une DAW basée sur le navigateur avec un assistant IA et des instruments IA
+<h2 align="center">Une DAW basée sur le navigateur avec un assistant IA et des instruments IA</h2>
 
 <div align="center">
   <h3><a href="https://kgaudiolab.github.io/kgstudio"><b>◀ Commencer à utiliser KGStudio en ligne dans votre navigateur ▶</b></a></h3>

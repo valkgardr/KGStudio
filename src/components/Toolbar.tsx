@@ -22,7 +22,7 @@ import { KGTempoRegion } from '../core/region/KGTempoRegion';
 import { KGMidiRegion } from '../core/region/KGMidiRegion';
 import { KGAudioTrack } from '../core/track/KGAudioTrack';
 import { plainToInstance } from 'class-transformer';
-import { FaPencil, FaCopy, FaPaste, FaTrash, FaWandMagicSparkles, FaListUl } from 'react-icons/fa6';
+import { FaPencil, FaCopy, FaPaste, FaTrash, FaListUl } from 'react-icons/fa6';
 import { KGMainContentState } from '../core/state/KGMainContentState';
 import { ConfigManager } from '../core/config/ConfigManager';
 import { regionDeleteManager } from '../util/regionDeleteUtil';
@@ -30,6 +30,7 @@ import { handleCopyOperation, handlePasteOperation } from '../util/copyPasteUtil
 import { convertProjectToMidi, convertMidiToProject } from '../util/midiUtil';
 import { KGOfflineRenderer } from '../core/audio-interface/KGOfflineRenderer';
 import KGDropdown from './common/KGDropdown';
+import AiSparkle from './common/AiSparkle';
 import FloatingPopup from './common/FloatingPopup';
 import FileImportModal from './common/FileImportModal';
 import LoadingOverlay from './common/LoadingOverlay';
@@ -1313,7 +1314,7 @@ const Toolbar: React.FC = () => {
             onClick={handleKGOneClick}
             className={!showSettings && showKGOnePanel ? 'active' : ''}
           >
-            <FaWandMagicSparkles />
+            <AiSparkle />
           </button>
           <button
             title={t('toolbar.button.chat')}
